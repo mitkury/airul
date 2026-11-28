@@ -19,7 +19,7 @@ files with `git submodule update --init vendor/airul`.
 - [Remove](actions/remove.md): improve through subtraction.
 - [Less wrong](actions/less-wrong.md): fix stupid code and weak decisions.
 - [Tidy](actions/tidy.md): simplify without changing behavior.
-- [Implicit to Explicit](actions/Implicit%20to%20Explicit.md) makes implicit state machines explicit.
+- [Implicit to Explicit](actions/implicit-to-explicit.md) makes implicit state machines explicit.
 - [Commit](actions/commit.md): review, check, and commit.
 - [Red, green, refactor](actions/red-green-tdd.md): start with a failing test.
 
