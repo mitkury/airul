@@ -1,7 +1,7 @@
 # Less wrong
 
-Be brutally critical of stupid code: hacks, silly abstractions, brittle special cases, duplication, misleading names, and unsafe defaults.
+Follow a real request through the code. Look for brittle special cases, duplicated decisions, and defaults that hide failures. Identify an input or sequence of events that shows the problem.
 
-Fix obvious problems and use sane refactors. Preserve useful behavior, fix broken behavior, and leave unrelated work intact. Propose larger changes before expanding the scope.
+Fix the cause and exercise that case through the usual entry point. Preserve useful behavior and unrelated work. Propose larger changes before expanding the scope.
 
-Run relevant checks. Report what improved and what still needs work.
+Report what improved and what still needs work.

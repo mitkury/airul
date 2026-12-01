@@ -1,7 +1,5 @@
 # Remove
 
-Make it better by taking things away.
+Question each feature, option, dependency, and layer. Trace its callers, including downstream packages, before deciding it can go. Check whether existing files or saved settings still depend on it.
 
-Question every feature, option, dependency, abstraction, and layer. Remove what adds more complexity than value. Explain what is lost and why the result is better.
-
-Keep the useful core, leave unrelated work intact, and check the result.
+Remove what costs more than it provides. Exercise the affected workflow and explain what users or maintainers lose and what becomes simpler.
