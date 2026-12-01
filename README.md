@@ -1,23 +1,36 @@
 # Agent instructions
 
-Short, opinionated instructions for AI agents. Rules guide ongoing work; actions describe specific tasks. Each file stands alone. Read what you need.
+Short, opinionated instructions for AI agents. Rules guide ongoing work. Actions describe specific tasks. Each file stands alone.
 
 Use individual files or add the collection as a submodule in any directory. Local instructions take precedence.
 
-To keep a pinned copy, run this from your repository root.
+## Use a pinned copy
+
+Add the submodule from your repository root.
 
 ```sh
 git submodule add https://github.com/mitkury/airul.git vendor/airul
 ```
 
-Then add a line such as `Read [how to code](vendor/airul/rules/how-to-code.md).`
-to your repository's `AGENTS.md`. In an existing checkout, fetch the pinned
-files with `git submodule update --init vendor/airul`.
+Include the setup command in your project's `AGENTS.md` so a fresh clone can
+initialize the rules. Adapt the links to the instructions your project uses.
+
+```md
+If the shared rules are missing, run `git submodule update --init vendor/airul` from the repository root.
+Read the [coding rules](vendor/airul/rules/how-to-code.md). When asked to tidy code, use [Tidy](vendor/airul/actions/tidy.md).
+```
+
+Commit `.gitmodules`, the `vendor/airul` submodule pointer, and `AGENTS.md` together.
+
+Projects migrating from the old `airul gen` command can use the `sources` in
+`.airul.json` to replace generated copies with links to their original files.
+Check each enabled editor's instruction entry point before removing the generator
+configuration.
 
 ## Actions
 
 - [Remove](actions/remove.md): improve through subtraction.
-- [Less wrong](actions/less-wrong.md): fix stupid code and weak decisions.
+- [Less wrong](actions/less-wrong.md) traces and fixes a reproducible problem.
 - [Tidy](actions/tidy.md): simplify without changing behavior.
 - [Implicit to Explicit](actions/implicit-to-explicit.md) makes implicit state machines explicit.
 - [Commit](actions/commit.md): review, check, and commit.
