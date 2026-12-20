@@ -29,10 +29,11 @@ configuration.
 
 ## Actions
 
-- [Remove](actions/remove.md): improve through subtraction.
-- [Less wrong](actions/less-wrong.md) traces and fixes a reproducible problem.
-- [Tidy](actions/tidy.md): simplify without changing behavior.
-- [Implicit to Explicit](actions/implicit-to-explicit.md) makes implicit state machines explicit.
+- [Code review](actions/code-review.md) checks correctness first and reports concrete findings.
+  - [Less wrong](actions/less-wrong.md) checks assumptions against a real request.
+  - [Remove](actions/remove.md) cuts unnecessary complexity.
+  - [Tidy](actions/tidy.md) simplifies names and control flow.
+  - [Implicit to Explicit](actions/implicit-to-explicit.md) makes hidden state machines explicit.
 - [Commit](actions/commit.md): review, check, and commit.
 - [Red, green, refactor](actions/red-green-tdd.md): start with a failing test.
 
